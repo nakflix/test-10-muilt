@@ -28,7 +28,7 @@ OWNER_ID = int(os.environ.get("OWNER_ID", "1458235021"))
 PORT = int(os.environ.get("PORT", "8080"))
 
 # force sub channel id, if you want enable force sub (shared across all bots)
-FORCE_SUB_CHANNEL_1 = int(os.environ.get("FORCE_SUB_CHANNEL_1", "-1006045952521"))
+FORCE_SUB_CHANNEL_1 = int(os.environ.get("FORCE_SUB_CHANNEL_1", "-1001833258305"))
 FORCE_SUB_CHANNEL_2 = int(os.environ.get("FORCE_SUB_CHANNEL_2", "-1001702435339"))
 FORCE_SUB_CHANNEL_3 = int(os.environ.get("FORCE_SUB_CHANNEL_3", "-1001652563648"))
 FORCE_SUB_CHANNEL_4 = int(os.environ.get("FORCE_SUB_CHANNEL_4", "-1001578726220"))
